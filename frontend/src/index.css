@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --color-surface: var(--theme-surface);
+  --color-surface-raised: var(--theme-surface-raised);
+  --color-surface-border: var(--theme-surface-border);
+  --color-accent: #6366f1;
+  --color-accent-dim: #4f46e5;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-muted: var(--theme-muted);
+  --color-text: var(--theme-text);
+}
+
+/* Light mode (day) */
+:root {
+  color-scheme: light;
+  --theme-surface: #f1f5f9;
+  --theme-surface-raised: #ffffff;
+  --theme-surface-border: #e2e8f0;
+  --theme-text: #0f172a;
+  --theme-muted: #64748b;
+}
+
+/* Dark mode (night) */
+:root.dark {
+  color-scheme: dark;
+  --theme-surface: #0f1117;
+  --theme-surface-raised: #171923;
+  --theme-surface-border: #2a2d3a;
+  --theme-text: #f8fafc;
+  --theme-muted: #94a3b8;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--theme-surface);
+  color: var(--theme-text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
